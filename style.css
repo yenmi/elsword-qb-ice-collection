@@ -91,3 +91,6 @@ body.fitSingle main{height:100vh;height:100dvh;height:var(--ice-vh,100dvh);displ
 
 /* V3.5 floating back to top */
 #backTop{position:fixed;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:90;width:52px;height:52px;min-height:52px;padding:0;border-radius:50%;background:#286da4;color:white;border:1px solid #fff;box-shadow:0 4px 16px #24445f40;display:grid;place-items:center;touch-action:manipulation}#backTop:active{transform:scale(.94)}#backTop:focus-visible{outline:3px solid #87bde7;outline-offset:3px}.fitSingle #backTop,.drawerOpen #backTop,#backTop[hidden]{display:none!important}
+
+/* V3.7 sticky overview header */
+.enhanced:not(.fitSingle) main>header{position:sticky;top:0;z-index:95;background:#eef5fb;padding:12px 4px;box-shadow:0 5px 8px -7px #24445f55;}
