@@ -85,3 +85,6 @@ body.fitSingle main{height:100vh;height:100dvh;height:var(--ice-vh,100dvh);displ
 .guideActions button{min-height:44px;padding:8px 12px}
 #guideNext{background:#286da4;color:white}
 @media(prefers-reduced-motion:reduce){#bootScreen{transition:none}.bootSpinner{animation-duration:2s}}
+
+/* V3.4 light startup */
+#bootScreen{background:radial-gradient(ellipse at 50% 38%,#fff,#e8f3ff 75%);color:#365d89}#bootScreen h2{color:#365d89}#bootScreen p,#bootScreen small{color:#527ca0}.bootBrand{text-shadow:none;color:#365d89}.bootSpinner{border-color:#d4e5f5;border-top-color:#518ac2}.bootArt{filter:none;width:min(55vw,230px)}.bootMovie{width:100%;height:auto;display:none}.bootArt.movieReady .bootMovie{display:block}.bootArt.movieReady svg{display:none}
