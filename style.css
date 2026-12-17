@@ -94,3 +94,6 @@ body.fitSingle main{height:100vh;height:100dvh;height:var(--ice-vh,100dvh);displ
 
 /* V3.7 sticky overview header */
 .enhanced:not(.fitSingle) main>header{position:sticky;top:0;z-index:95;background:#eef5fb;padding:12px 4px;box-shadow:0 5px 8px -7px #24445f55;}
+
+/* V4.0 image placeholders */
+.overview figure img.icePending:not([src]){width:100%!important;height:160px!important;background:linear-gradient(110deg,#e5edf5 20%,#f7fbff 45%,#e5edf5 70%);background-size:200% 100%;animation:iceSkeleton 1.6s linear infinite;color:transparent}.single figure img.icePending:not([src]){min-height:180px!important;background:#e5edf5;color:transparent}@keyframes iceSkeleton{to{background-position:-200% 0}}@media(prefers-reduced-motion:reduce){.icePending{animation:none!important}}
